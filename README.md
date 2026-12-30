@@ -67,17 +67,18 @@ AI 에이전트를 구현·검증에 활용했으며, 요구사항 결정·작�
 
 ## Research & Awards
 
-학술대회 프로그램에서 확인된 공동 연구:
+학술대회 연구 실적:
 
 | 학술대회 | 논문 | 역할 |
 | :--- | :--- | :--- |
+| 한국정보보호학회 2025 영남지부 정보보호학술논문발표회 | LLM 기반 웹 콘텐츠 분석을 통한 악성 암호화 압축파일 자동 분석 API 서버 개발 | **제1저자 · 한국정보보호학회장상 수상** |
 | 한국통신학회 2025 하계종합학술발표회 | [LLM 기반 웹 콘텐츠 분석을 통한 암호화 압축파일의 악성코드 차단 자동화 기술 개발](https://conf.kics.or.kr/2025s/downloadProgram?type=program#page=129) | **제1저자** · 공동 연구 및 논문 작성 |
 | 한국정보보호학회 CISC-S'25 | [AI 기반 웹 콘텐츠 분석을 통한 암호화 압축파일 악성코드 탐지 및 차단 기술 개발](https://di0zxmb8pwajl.cloudfront.net/kiisc/conference/ciscw2025/programBook_v12.pdf#page=10) | 공동 연구 |
 | 한국정보보호학회 CISC-S'25 | [클라우드 오브젝트 스토리지 기반 개인정보 및 악성 파일 자동 탐지 시스템 개발](https://di0zxmb8pwajl.cloudfront.net/kiisc/conference/ciscw2025/programBook_v12.pdf#page=18) | 연구 아이디어 및 요구사항 기획, 공동저자 |
 
 **수상**
 
-- 한국정보보호학회장상 (2025년)
+- **한국정보보호학회장상** (2025.06.13) — [2025년 영남지부 정보보호학술논문발표회](https://manuscriptlink.com/society/kiisc/homepage/bbs/nn/article/4151), 제1저자
 
 ## Skills & Learning
 
